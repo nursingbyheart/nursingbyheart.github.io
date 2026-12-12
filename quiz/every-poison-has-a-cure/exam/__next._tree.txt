@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/1yc24uerdixtf.css","style"]
+:HL["/_next/static/media/Outfit_subset-s.p.2fcdi66ey6c96.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":"exam","h":96,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"every-poison-has-a-cure","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"quiz","h":64,"c":"$Q2"}]]
+0:{"b":"QSTvqprIl4SjfrOEOHufF","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

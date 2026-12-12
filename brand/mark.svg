@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="46%" r="72%">
+    <stop offset="0" stop-color="#1F0E3A"/><stop offset="0.55" stop-color="#0E0720"/><stop offset="1" stop-color="#07040F"/>
+  </radialGradient>
+  <linearGradient id="hg" x1="0.5" y1="0" x2="0.5" y2="1">
+    <stop offset="0" stop-color="#FF5CA3"/><stop offset="0.45" stop-color="#FF2E88"/><stop offset="1" stop-color="#D8166E"/>
+  </linearGradient>
+  <linearGradient id="lg" gradientUnits="userSpaceOnUse" x1="173" y1="0" x2="788" y2="0">
+    <stop offset="0" stop-color="#2BE4FF"/><stop offset="0.3" stop-color="#7DEFFF"/><stop offset="1" stop-color="#C4FAFF"/>
+  </linearGradient>
+  <filter id="halo" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="46"/></filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+
+<path d="M 532.10 300.54 A 192.00 192.00 0 0 1 869.00 426.50 C 869.00 537.50 772.74 626.67 539.00 822.80 C 520.61 838.23 515.39 838.23 497.00 822.80 C 263.26 626.67 167.00 537.50 167.00 426.50 A 192.00 192.00 0 0 1 503.90 300.54 C 513.75 311.86 522.25 311.86 532.10 300.54 Z" fill="url(#hg)"/>
+<path d="M 173.00 546.50 L 272.00 546.50 L 350.00 348.50 L 422.00 666.50 L 476.00 546.50 L 632.00 546.50 M 686.00 528.50 L 686.00 321.50" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="url(#lg)" stroke-width="33.00"/><path d="M 686.00 321.50 C 716.00 372.50 806.00 405.50 746.00 471.50 C 761.00 426.50 735.50 404.00 686.00 384.50 Z" fill="url(#lg)" stroke="url(#lg)" stroke-linejoin="round" stroke-width="22.50"/><ellipse cx="632.00" cy="546.50" rx="73.50" ry="50.40" transform="rotate(-22 632.00 546.50)" fill="url(#lg)"/>
+</svg>
